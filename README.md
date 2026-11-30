@@ -1,5 +1,5 @@
 # toyota-price-analysis-kolesa-kz
-\# Toyota Price Analysis on Kolesa.kz
+# Toyota Price Analysis on Kolesa.kz
 
 ## Project Overview
 
@@ -52,11 +52,11 @@ The model captured important relationships between vehicle specifications and ma
 
 ## Project Files
 
-- `toyota_price_analysis.ipynb` — data collection, cleaning, analysis, and modeling.
-- `toyota_price_analysis_report.pdf` — detailed project report.
-- `toyota_price_analysis_presentation.pdf` — project presentation.
-- `toyota_price_dashboard.pbix` — Power BI dashboard.
-- `toyota_dataset.csv` — dataset used for analysis.
+- `toyota-price-analysis-kolesa-kz.ipynb` — data collection, cleaning, analysis, and modeling.
+- `toyota-price-analysis-kolesa-kz_report.pdf` — detailed project report.
+- `toyota-price-analysis-kolesa-kz_presentation.pdf` — project presentation.
+- `toyota-price-analysis-kolesa-kz_dashboard.pbix` — Power BI dashboard.
+- `toyota-price-analysis-kolesa-kz_dataset.csv` — dataset used for analysis.
 
 ## Limitations
 
@@ -64,4 +64,6 @@ The dataset reflects listings available at the time of collection rather than co
 
 ## Author
 
-Ayazhan Aitzhanova
+Ayazhan Aitzhanova  
+BS Statistics and Data Science Student  
+Suleyman Demirel University
